@@ -1273,3 +1273,27 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+/*--------------------------------------------------------------
+# ORCID, PT | EN e Contato
+--------------------------------------------------------------*/
+.header .social-links a.orcid,
+.header .social-links a.lang {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.contact .contato-lista {
+  list-style: none;
+  padding: 0;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.contact .contato-lista li {
+  padding: 8px 0;
+}
+
+.contact .contato-lista i {
+  color: var(--accent-color);
+  margin-right: 6px;
+}
