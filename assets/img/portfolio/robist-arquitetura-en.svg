@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="Roboto, Arial, sans-serif">
+<rect width="1200" height="900" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6c7a89"/></marker></defs>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#173b6c">Robist · Physical AI architecture</text>
+<rect x="60" y="92" width="740" height="62" rx="10" fill="#173b6c"/>
+<text x="430" y="132" text-anchor="middle" font-size="24" fill="#fff">Instruction: voice · text · web console</text>
+<line x1="430" y1="156" x2="430" y2="182" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="60" y="184" width="740" height="88" rx="10" fill="#e8f4fb" stroke="#149ddd" stroke-width="2.5"/>
+<text x="84" y="222" font-size="25" font-weight="700" fill="#173b6c">1. Cognitive</text>
+<text x="84" y="254" font-size="19" fill="#34495e">Vision-language model reads the instruction and picks skills</text>
+<line x1="430" y1="270" x2="430" y2="288" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="60" y="290" width="740" height="88" rx="10" fill="#e8f4fb" stroke="#149ddd" stroke-width="2.5"/>
+<text x="84" y="328" font-size="25" font-weight="700" fill="#173b6c">2. Skills</text>
+<text x="84" y="360" font-size="19" fill="#34495e">Skill catalog and declarative missions, with human approval</text>
+<line x1="430" y1="376" x2="430" y2="394" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="60" y="396" width="740" height="88" rx="10" fill="#e8f4fb" stroke="#149ddd" stroke-width="2.5"/>
+<text x="84" y="434" font-size="25" font-weight="700" fill="#173b6c">3. Perception</text>
+<text x="84" y="466" font-size="19" fill="#34495e">Cameras, LiDAR, force/torque and robot state</text>
+<line x1="430" y1="482" x2="430" y2="500" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="60" y="502" width="740" height="88" rx="10" fill="#e8f4fb" stroke="#149ddd" stroke-width="2.5"/>
+<text x="84" y="540" font-size="25" font-weight="700" fill="#173b6c">4. Motion</text>
+<text x="84" y="572" font-size="19" fill="#34495e">Nav2 · MoveIt 2 · learned policies (RL / VLA)</text>
+<line x1="430" y1="588" x2="430" y2="606" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="60" y="608" width="740" height="88" rx="10" fill="#fff4e5" stroke="#e67e22" stroke-width="2.5"/>
+<text x="84" y="646" font-size="25" font-weight="700" fill="#173b6c">5. Physical execution</text>
+<text x="84" y="678" font-size="19" fill="#34495e">Safety gate: speed, limits and stop</text>
+<rect x="850" y="184" width="290" height="406" rx="10" fill="#fff" stroke="#173b6c" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="995" y="230" text-anchor="middle" font-size="23" font-weight="700" fill="#173b6c">Topologies compared</text>
+<rect x="872" y="262" width="246" height="60" rx="8" fill="#e8f4fb" stroke="#149ddd" stroke-width="1.5"/>
+<text x="995" y="299" text-anchor="middle" font-size="19" fill="#173b6c">Hierarchical TAMP</text>
+<rect x="872" y="344" width="246" height="60" rx="8" fill="#e8f4fb" stroke="#149ddd" stroke-width="1.5"/>
+<text x="995" y="381" text-anchor="middle" font-size="19" fill="#173b6c">VLA as a tool</text>
+<rect x="872" y="426" width="246" height="60" rx="8" fill="#e8f4fb" stroke="#149ddd" stroke-width="1.5"/>
+<text x="995" y="463" text-anchor="middle" font-size="19" fill="#173b6c">Dual system (S2/S1)</text>
+<rect x="872" y="508" width="246" height="60" rx="8" fill="#e8f4fb" stroke="#149ddd" stroke-width="1.5"/>
+<text x="995" y="545" text-anchor="middle" font-size="19" fill="#173b6c">End-to-end VLA</text>
+<line x1="848" y1="387.0" x2="806" y2="387.0" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="430" y1="696" x2="430" y2="738" stroke="#6c7a89" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="452" y="724" font-size="19" font-style="italic" fill="#6c7a89">same ROS 2 contract (Jazzy)</text>
+<rect x="60.0" y="744" width="340" height="66" rx="10" fill="#173b6c" stroke="#173b6c" stroke-width="2.5"/>
+<text x="230.0" y="786" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Real robot</text>
+<rect x="430.0" y="744" width="340" height="66" rx="10" fill="#fff" stroke="#173b6c" stroke-width="2.5"/>
+<text x="600.0" y="786" text-anchor="middle" font-size="24" font-weight="700" fill="#173b6c">Gazebo</text>
+<rect x="800.0" y="744" width="340" height="66" rx="10" fill="#fff" stroke="#173b6c" stroke-width="2.5"/>
+<text x="970.0" y="786" text-anchor="middle" font-size="24" font-weight="700" fill="#173b6c">Isaac Sim / Lab</text>
+</svg>
